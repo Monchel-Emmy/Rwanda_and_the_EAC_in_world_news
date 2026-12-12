@@ -109,7 +109,12 @@ story += [Paragraph("5. Weekly news monitor and limits", styles["H1Custom"]),
           Paragraph("Repository", styles["H2Custom"]),
           Paragraph("https://github.com/Monchel-Emmy/Rwanda_and_the_EAC_in_world_news", styles["BodyCustom"]),
           Spacer(1, 0.15*cm),
-          Paragraph("All notebooks, reusable modules, data instructions, contributions, and this report are organized for rerunning and review.", styles["Small"])]
+          Paragraph("All notebooks, reusable modules, data instructions, contributions, and this report are organized for rerunning and review.", styles["Small"]),
+          Paragraph("The Stage 5 monitor is implemented in <b>src/product/weekly_monitor.py</b> and <b>notebooks/05_weekly_monitor.ipynb</b>. It defines <b>week_report(country, week)</b>, builds CAMEO event-type share vectors, and ranks earlier country-weeks by cosine similarity.", styles["BodyCustom"]),
+          Paragraph("The current test dataset contains only 2026-12-07 for Rwanda, so three real example weeks are not yet available. The complete three-month dataset is required before this assignment requirement can be demonstrated.", styles["BodyCustom"]),
+          Spacer(1, 0.25*cm),
+          ]
+
 
 doc.build(story, onFirstPage=footer, onLaterPages=footer)
 print(OUT)

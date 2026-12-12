@@ -26,4 +26,8 @@ The ZIP sample was 7.4 MB, unzipped CSV was 46.6 MB, and Parquet was 8.4 MB. An 
 
 ## 5. Product and limits
 
-The monitor is designed around `week_report(country, week)`, event-type share vectors, cosine similarity, the five closest previous weeks, and three source links. GDELT uses machine coding, may duplicate or misclassify events, and measures media attention rather than facts. Wikipedia categories are heuristic labels. Source articles should be checked manually, and media-frequency counts should not be interpreted as causal evidence.
+The Stage 5 monitor is implemented in `src/product/weekly_monitor.py` and `notebooks/05_weekly_monitor.ipynb`. `week_report(country, week)` returns top event types, average tone, main actors, three source links, and the five closest previous weeks by cosine similarity over CAMEO event-root share vectors.
+
+The current test dataset contains only one Rwanda week, `2026-12-07`; therefore, the assignment's requirement for three example weeks cannot yet be demonstrated honestly. Run the complete three-month dataset before the final report and report three real dates with their results and interpretation. Do not substitute synthetic weeks or infer similarity from a different period.
+
+GDELT uses machine coding, may duplicate or misclassify events, and measures media attention rather than facts. Wikipedia categories are heuristic labels. Source articles should be checked manually, and media-frequency counts should not be interpreted as causal evidence.
