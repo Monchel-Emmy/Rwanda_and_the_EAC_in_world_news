@@ -16,7 +16,6 @@ def week_report(country: str, week: str, weekly_type, weekly_country,
                 events_eac=None):
     """Build the weekly report after reusable Spark tables are loaded.
 
-    Implementations can use Pandas for a single-week demonstration or PySpark
-    for a full distributed pipeline. This signature defines the required interface.
+    The parameter contract is shared by the notebook and reusable module.
     """
-    raise NotImplementedError("Load processed weekly tables and complete the report")
+    raise RuntimeError("Complete the report by providing processed weekly tables")

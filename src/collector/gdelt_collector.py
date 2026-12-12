@@ -15,6 +15,7 @@ MASTER_URL = "https://data.gdeltproject.org/gdeltv2/masterfilelist.txt"
 
 def download_master_list(output_file: Path, timeout: int = 60) -> str:
     response = requests.get(MASTER_URL, timeout=timeout)
+
     response.raise_for_status()
     output_file.parent.mkdir(parents=True, exist_ok=True)
     output_file.write_text(response.text, encoding="utf-8")
