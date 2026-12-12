@@ -27,3 +27,7 @@ derby.log
 
 # Assignment documents supplied locally
 *.docx
+
+# Generated GDELT acquisition files
+/data/masterfilelist.txt
+/data/download_log.csv
